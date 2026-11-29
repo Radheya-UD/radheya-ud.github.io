@@ -1,6 +1,6 @@
 # Hi, I'm Radheya
 
-I'm a Ph.D. student in Quantum Science and Engineering at the University of Delaware. I design tiny photonic devices that help us work with light, one photon at a time. My research focuses on making it easier to generate, guide, and collect photons from erbium ions embedded in gallium arsenide, with quantum networks as the longer-term goal.
+I'm a Ph.D. student in Quantum Science and Engineering at the University of Delaware. I design tiny photonic devices that help us work with light, one photon at a time. My research focuses on making it easier to generate, guide, and collect photons from erbium ions embedded in gallium arsenide, with quantum networks and electrically pumped single-photon emitters as the longer-term goals.
 
 I enjoy designing photonic devices and characterizing how they behave in the lab. Much of my design work uses inverse design, where I start with what I want light to do and use optimization to find a suitable structure. I like working with fabrication and measurement teams to see how those designs hold up in practice. I'm also interested in quantum optics and using spectroscopy to understand how light interacts with matter.
 
