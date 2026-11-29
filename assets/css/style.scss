@@ -1,0 +1,35 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.poster-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.poster-section__photo {
+  margin: 0;
+}
+
+.poster-section__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.poster-section__photo figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 600px) {
+  .poster-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
