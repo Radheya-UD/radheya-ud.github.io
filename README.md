@@ -2,7 +2,7 @@
 
 I'm a Ph.D. student in Quantum Science and Engineering at the University of Delaware. I design tiny photonic devices that help us work with light, one photon at a time. My research focuses on making it easier to generate, guide, and collect photons from erbium ions embedded in gallium arsenide, with quantum networks as the longer-term goal.
 
-I enjoy taking a device from an idea to a simulated design, then working with fabrication and measurement teams to understand what it takes to make it work in practice. Much of my work uses inverse design: we tell an optimization routine what we want light to do, and it helps find a structure that can do it.
+I enjoy designing photonic devices and characterizing how they behave in the lab. Much of my design work uses inverse design, where I start with what I want light to do and use optimization to find a suitable structure. I like working with fabrication and measurement teams to see how those designs hold up in practice. I'm also interested in quantum optics and using spectroscopy to understand how light interacts with matter.
 
 ## Projects
 
@@ -60,7 +60,7 @@ In our paper, all three device types achieved **more than 90% PTF** in a single 
 
 ![Pattern-transfer fidelity maps for a polarization demultiplexer, grating coupler, and topology-optimized coupler, with extra material in red and missing material in blue.](/assets/img/ptf-figure-5.png)
 
-*White and black show correctly matched material and air; red marks extra material, blue marks missing material, and gray marks excluded areas. Figure 5 from L. H. Mai, R. S. Sarode, et al., [“Versatile Sleeve-and-Bulk Fabrication of Inversely Designed Nanophotonic Structures with High Pattern Transfer Fidelity”](https://arxiv.org/abs/2609.13460v1) (2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Extracted from the PDF; the surrounding page text and original caption are omitted.*
+*White and black show correctly matched material and air; red marks extra material, blue marks missing material, and gray marks excluded areas. Figure 5 from L. H. Mai, R. S. Sarode, et al., [“Versatile Sleeve-and-Bulk Fabrication of Inversely Designed Nanophotonic Structures with High Pattern Transfer Fidelity”](https://arxiv.org/abs/2609.13460v1) (2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Extracted from the PDF.*
 
 | Device | Pattern-transfer fidelity |
 | --- | --- |
