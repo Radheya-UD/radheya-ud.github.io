@@ -114,6 +114,7 @@ L. H. Mai, R. S. Sarode, et al., [“Versatile Sleeve-and-Bulk Fabrication of In
 
 ## Talks, posters, and learning
 
+- Presented the poster “Inverse Design Nanophotonics for Solid-State Spin-Photon Interfaces” at the APS Mid-Atlantic Section meeting, November 2026.
 - Research talks at the University of Virginia: Physics Seminar and Materials Science class, September 2026.
 - Poster on fabrication-robust inverse-designed couplers at Bryn Mawr Quantum Day, September 2025.
 - Poster on inverse-design nanophotonics at the PhotonicsNJ Member Event, July 2025.
